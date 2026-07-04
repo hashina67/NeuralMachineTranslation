@@ -1,0 +1,10 @@
+{
+  "dev_bleu": 0.023460577766117808,
+  "test_bleu": 0.025320170816052368,
+  "test_bertscore_f1": -0.04055051505565643,
+  "inference_seconds_test_1000": 57.344229138005176,
+  "trainable_parameters": 6629824,
+  "epochs": 5,
+  "beam_width_available": 3,
+  "submission_decoder": "beam"
+}

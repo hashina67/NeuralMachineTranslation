@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.ipython/
+.jupyter/
+.jupyter_runtime/
+.pytest_cache/
+.mypy_cache/
+
+outputs/*.pt
+outputs/*.pth
+outputs/*.ckpt
+outputs/*.bin
+outputs/*.pkl
+outputs/*.pickle
+
+*.Zone.Identifier

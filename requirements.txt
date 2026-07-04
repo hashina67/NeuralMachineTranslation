@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+tqdm
+nltk
+torch
+nbformat
+nbclient
+ipykernel
+bert-score

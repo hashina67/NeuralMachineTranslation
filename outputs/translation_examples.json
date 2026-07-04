@@ -1,0 +1,62 @@
+[
+  {
+    "source_id": 1,
+    "source": "एक्लिप्स् इति प्रोग्रामर् कृते दोषान्वेषणे अपि साहाय्यं करोति।",
+    "reference": "Eclipse also helps the programmer to find out errors.",
+    "prediction": "so\u0001 let us go to the the\u0001"
+  },
+  {
+    "source_id": 2,
+    "source": "विश्वासकारणादेव समभाषि मया वचः। इति यथा शास्त्रे लिखितं तथैवास्माभिरपि विश्वासजनकम् आत्मानं प्राप्य विश्वासः क्रियते तस्माच्च वचांसि भाष्यन्ते।",
+    "reference": "\"We having the same spirit of faith, according as it is written, I believed, and therefore have I spoken; we also believe, and therefore speak;\"",
+    "prediction": "\" and when i say unto them\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001 and\u0001\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001\u0001 \""
+  },
+  {
+    "source_id": 3,
+    "source": "तदा, तत्स्वयं ड्रैवर निमित्तम् अन्वेष्यति। अहं 'Cancel' इत्यस्योपरि नुदामि।",
+    "reference": "Then it will automatically begin searching for drivers. I will click on Cancel.",
+    "prediction": "then click on the\u0001 click on the\u0001 click on the right side\u0001"
+  },
+  {
+    "source_id": 4,
+    "source": "सर्वेभ्यः इटरेशन्-अर्थम्, iterator इतीदं प्रत्येकस्मै इण्डेक्स्-वेल्यू-इत्यस्मै सेट् क्रियते । 1,1 पश्चात् 1,2  एवम्…",
+    "reference": "The iterator will be set to each of the indices values for each iteration- say, 1 comma 1, then 1 comma 2 and so on.",
+    "prediction": "this is the\u0001\u0001\u0001\u0001\u0001 the the\u0001\u0001 i will be a web browser\u0001 1\u0001"
+  },
+  {
+    "source_id": 5,
+    "source": "अपरं द्वितीयमुद्रायां तेन मोचितायां द्वितीयस्य प्राणिन आगत्य पश्येति वाक् मया श्रुता।",
+    "reference": "\"And when he had opened the second seal, I heard the second beast say, Come and see.\"",
+    "prediction": "\" and when they were astonished\u0001\u0001 and\u0001\u0001 and\u0001\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 and\u0001 \"\u0001 \""
+  },
+  {
+    "source_id": 6,
+    "source": "वयम्, ओब्जेक्ट्स् स्वकीयान् स्थितीन्  फील्ड्स् मध्ये स्टोर् कुर्वन्तीति ज्ञातवन्तः ।",
+    "reference": "We know that objects store their individual states in fields.",
+    "prediction": "in this tutorial\u0001 we will learn how to the the in the in between\u0001"
+  },
+  {
+    "source_id": 7,
+    "source": "बाल: युष्मासु विश्वासं करोति ।",
+    "reference": "Boy has belief on you all.",
+    "prediction": "child has affection in you\u0001"
+  },
+  {
+    "source_id": 8,
+    "source": "प्रकृति का अवलोकन करने से आप आश्चर्य चकित हो सकते है ।",
+    "reference": "Observing the nature helps create a sense of wonder in you.",
+    "prediction": "\" the the of the\u0001 of the\u0001\u0001"
+  },
+  {
+    "source_id": 9,
+    "source": "यूयं कीदृक् तस्याज्ञा अपालयत भयकम्पाभ्यां तं गृहीतवन्तश्चैतस्य स्मरणाद् युष्मासु तस्य स्नेहो बाहुल्येन वर्त्तते।",
+    "reference": "\"And his inward affection is more abundant toward you, whilst he remembereth the obedience of you all, how with fear and trembling ye received him.\"",
+    "prediction": "\" and when he was the\u0001 of the\u0001 of the\u0001 of the\u0001 of the\u0001 of the\u0001 of the\u0001 of god\u0001 \""
+  },
+  {
+    "source_id": 10,
+    "source": "\"वर्षाया: जलस्य कश्चन अंश: भूमौ शुष्को भूत्वा अन्तर्भवति,तदेव एकत्र आगत्य भौमं जलं भवति।\"",
+    "reference": "A part of rain water is absorbedby earth. Water collected under the earth is called undergroundwater.",
+    "prediction": "\" and the <unk> of the\u0001 of the\u0001 of the\u0001 of the\u0001 of <unk>\u0001 \""
+  }
+]
