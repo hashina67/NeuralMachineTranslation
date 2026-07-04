@@ -45,17 +45,6 @@ Run all cells in order. The notebook will:
 4. Report inference time and parameter count
 5. Write `submission.csv`
 
-## Evaluation Day (Private Test Set)
-
-During in-class evaluation, when the private test set is released:
-
-1. Place the new Sanskrit test CSV in `Datasets/` (same format: `Source_id`, `Sentence_sa`)
-2. Open `Sanskrit_English_NMT_Assignment.ipynb`
-3. The trained checkpoint is saved at `outputs/best_seq2seq_attention.pt`
-4. Run the inference cells to generate predictions for the new test set
-5. A new `submission.csv` will be written automatically
-
-If the checkpoint is not available, re-run the training cells first (takes ~30 minutes on CPU).
 
 ## Final Scores (Provided Test Set)
 
